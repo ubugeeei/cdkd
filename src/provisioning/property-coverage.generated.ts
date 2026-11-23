@@ -3339,6 +3339,7 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
         'VisibilityConfig',
       ]),
       silentDrop: new Map<string, string>([
+        ['AnalyticsConfig', 'not yet implemented by cdkd'],
         ['ApplicationConfig', 'not yet implemented by cdkd'],
         ['DataProtectionConfig', 'not yet implemented by cdkd'],
         ['MonetizationConfig', 'not yet implemented by cdkd'],

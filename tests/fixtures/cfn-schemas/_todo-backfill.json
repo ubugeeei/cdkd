@@ -363,6 +363,7 @@
       "UnreferencedFileRemoval"
     ],
     "AWS::WAFv2::WebACL": [
+      "AnalyticsConfig",
       "ApplicationConfig",
       "DataProtectionConfig",
       "MonetizationConfig",
