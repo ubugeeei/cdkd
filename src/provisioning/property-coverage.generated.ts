@@ -2986,6 +2986,7 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
         ],
         ['BucketNamePrefix', 'not yet implemented by cdkd'],
         ['BucketNamespace', 'not yet implemented by cdkd'],
+        ['DefaultStorageClass', 'not yet implemented by cdkd'],
         ['MetadataConfiguration', 'not yet implemented by cdkd'],
         ['MetadataTableConfiguration', 'not yet implemented by cdkd'],
       ]),

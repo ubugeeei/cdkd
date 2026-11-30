@@ -338,6 +338,7 @@
       "AbacStatus",
       "BucketNamePrefix",
       "BucketNamespace",
+      "DefaultStorageClass",
       "MetadataConfiguration",
       "MetadataTableConfiguration"
     ],
