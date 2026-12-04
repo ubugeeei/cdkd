@@ -1910,6 +1910,7 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
         'DNSName',
         'Id',
         'LustreMountName',
+        'OntapInterclusterIpAddresses',
         'ResourceARN',
         'RootVolumeId',
       ]),
