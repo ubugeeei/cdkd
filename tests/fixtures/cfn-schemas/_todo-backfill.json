@@ -106,6 +106,7 @@
     "AWS::EC2::Instance": [
       "AdditionalInfo",
       "Affinity",
+      "AvailabilityZoneId",
       "CpuOptions",
       "EnclaveOptions",
       "HibernationOptions",

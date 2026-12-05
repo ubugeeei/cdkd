@@ -1137,6 +1137,7 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
       silentDrop: new Map<string, string>([
         ['AdditionalInfo', 'not yet implemented by cdkd'],
         ['Affinity', 'not yet implemented by cdkd'],
+        ['AvailabilityZoneId', 'not yet implemented by cdkd'],
         ['CpuOptions', 'not yet implemented by cdkd'],
         [
           'ElasticGpuSpecifications',
@@ -1167,6 +1168,7 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
         ['Volumes', 'not yet implemented by cdkd'],
       ]),
       createOnlyDrops: new Set<string>([
+        'AvailabilityZoneId',
         'CpuOptions',
         'ElasticGpuSpecifications',
         'ElasticInferenceAccelerators',
