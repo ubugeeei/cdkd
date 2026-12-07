@@ -554,14 +554,16 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
       ]),
       silentDrop: new Map<string, string>([
         ['CapacityProviderConfiguration', 'not yet implemented by cdkd'],
+        ['CpuConfigurations', 'not yet implemented by cdkd'],
         ['FilesystemConfigurations', 'not yet implemented by cdkd'],
         ['HooksConfiguration', 'not yet implemented by cdkd'],
         ['PlatformVersion', 'not yet implemented by cdkd'],
         ['RequestHeaderConfiguration', 'not yet implemented by cdkd'],
         ['ResourceConfigurations', 'not yet implemented by cdkd'],
         ['Tags', 'not yet implemented by cdkd'],
+        ['WorkloadIdentityTemplateArn', 'not yet implemented by cdkd'],
       ]),
-      createOnlyDrops: new Set<string>(),
+      createOnlyDrops: new Set<string>(['CpuConfigurations']),
       readOnly: new Set<string>([
         'AgentRuntimeArn',
         'AgentRuntimeId',

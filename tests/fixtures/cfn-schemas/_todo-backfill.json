@@ -37,12 +37,14 @@
     ],
     "AWS::BedrockAgentCore::Runtime": [
       "CapacityProviderConfiguration",
+      "CpuConfigurations",
       "FilesystemConfigurations",
       "HooksConfiguration",
       "PlatformVersion",
       "RequestHeaderConfiguration",
       "ResourceConfigurations",
-      "Tags"
+      "Tags",
+      "WorkloadIdentityTemplateArn"
     ],
     "AWS::CertificateManager::Certificate": [
       "CertificateUsage",
