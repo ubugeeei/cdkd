@@ -81,7 +81,7 @@ SDK-backed types whose computed attribute is unenriched: only exposed on the #61
 | `AWS::Lambda::EventSourceMapping` | `EventSourceMappingArn` |
 | `AWS::Lambda::Function` | `Arn`, `SnapStartResponse` |
 | `AWS::Lambda::MicrovmImage` | `CreatedAt`, `LatestActiveImageVersion`, `LatestFailedImageVersion`, `State`, `UpdatedAt` |
-| `AWS::Logs::LogGroup` | `Arn` |
+| `AWS::Logs::LogGroup` | `Arn`, `LogGroupArn` |
 | `AWS::Neptune::DBCluster` | `ClusterResourceId`, `Endpoint`, `Port`, `ReadEndpoint` |
 | `AWS::Neptune::DBInstance` | `Endpoint`, `Port` |
 | `AWS::RDS::DBCluster` | `DBClusterArn`, `StorageEncryptionType`, `StorageThroughput` |
@@ -209,7 +209,7 @@ SDK-backed types whose computed attribute is unenriched: only exposed on the #61
 | `AWS::Lambda::MicrovmImage` | yes | sdk-fallback-gap | `CreatedAt` (GAP), `ImageArn` (allow), `LatestActiveImageVersion` (GAP), `LatestFailedImageVersion` (GAP), `State` (GAP), `UpdatedAt` (GAP) |
 | `AWS::Lambda::Permission` | yes | enriched | `Id` (allow) |
 | `AWS::Lambda::Url` | yes | enriched | `FunctionArn` (OK), `FunctionUrl` (OK) |
-| `AWS::Logs::LogGroup` | yes | sdk-fallback-gap | `Arn` (GAP) |
+| `AWS::Logs::LogGroup` | yes | sdk-fallback-gap | `Arn` (GAP), `LogGroupArn` (GAP) |
 | `AWS::Neptune::DBCluster` | yes | sdk-fallback-gap | `ClusterResourceId` (GAP), `Endpoint` (GAP), `Port` (GAP), `ReadEndpoint` (GAP) |
 | `AWS::Neptune::DBInstance` | yes | sdk-fallback-gap | `Endpoint` (GAP), `Port` (GAP) |
 | `AWS::Neptune::DBSubnetGroup` | yes | no-computed-attr | _(none)_ |

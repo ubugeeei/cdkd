@@ -859,6 +859,10 @@
         {
           "name": "Arn",
           "status": "cached"
+        },
+        {
+          "name": "LogGroupArn",
+          "status": "construct-attribute"
         }
       ],
       "gaps": []

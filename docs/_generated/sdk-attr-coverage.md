@@ -68,7 +68,7 @@ None. Every `Arn`/`Url` read-only attribute on a cached SDK-backed type is cache
 | `AWS::Lambda::LayerVersion` | covered | `LayerVersionArn` (cached) |
 | `AWS::Lambda::MicrovmImage` | covered | `ImageArn` (cached) |
 | `AWS::Lambda::Url` | covered | `FunctionArn` (cached), `FunctionUrl` (cached) |
-| `AWS::Logs::LogGroup` | covered | `Arn` (cached) |
+| `AWS::Logs::LogGroup` | covered | `Arn` (cached), `LogGroupArn` (ctor) |
 | `AWS::Pipes::Pipe` | covered | `Arn` (cached) |
 | `AWS::RDS::DBCluster` | covered | `DBClusterArn` (ctor) |
 | `AWS::RDS::DBInstance` | covered | `DBInstanceArn` (ctor) |

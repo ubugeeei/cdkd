@@ -2490,7 +2490,7 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
         ],
       ]),
       createOnlyDrops: new Set<string>(),
-      readOnly: new Set<string>(['Arn']),
+      readOnly: new Set<string>(['Arn', 'LogGroupArn']),
       ccRouteUnavailable: false,
     },
   ],
