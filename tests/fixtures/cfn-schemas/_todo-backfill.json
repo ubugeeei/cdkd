@@ -66,6 +66,7 @@
       "Visibility"
     ],
     "AWS::Cognito::UserPool": [
+      "AcrConfiguration",
       "DcrConfiguration",
       "IssuerConfiguration",
       "KeyConfiguration"

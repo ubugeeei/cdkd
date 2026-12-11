@@ -897,6 +897,7 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
         'WebAuthnUserVerification',
       ]),
       silentDrop: new Map<string, string>([
+        ['AcrConfiguration', 'not yet implemented by cdkd'],
         ['DcrConfiguration', 'not yet implemented by cdkd'],
         ['IssuerConfiguration', 'not yet implemented by cdkd'],
         ['KeyConfiguration', 'not yet implemented by cdkd'],
