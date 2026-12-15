@@ -181,6 +181,9 @@
     "AWS::Glue::Connection": [
       "Tags"
     ],
+    "AWS::IAM::Role": [
+      "MaxSigninSessionDuration"
+    ],
     "AWS::Kinesis::Stream": [
       "RecordDistributionStrategy",
       "WarmThroughputMiBps"

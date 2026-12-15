@@ -2148,7 +2148,9 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
         'RoleName',
         'Tags',
       ]),
-      silentDrop: new Map<string, string>(),
+      silentDrop: new Map<string, string>([
+        ['MaxSigninSessionDuration', 'not yet implemented by cdkd'],
+      ]),
       createOnlyDrops: new Set<string>(),
       readOnly: new Set<string>(['Arn', 'RoleId']),
       ccRouteUnavailable: false,
