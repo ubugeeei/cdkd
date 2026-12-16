@@ -350,7 +350,7 @@ export const PROPERTY_SHAPES: ReadonlyMap<string, string> = new Map<string, stri
   ],
   [
     'AWS::S3Vectors::VectorBucket',
-    '{"EncryptionConfiguration":"object","Tags":"array","Tags[]":"object"}',
+    '{"EncryptionConfiguration":"object","LoggingConfiguration":"object","LoggingConfiguration.TargetObjectKeyFormat":"object","LoggingConfiguration.TargetObjectKeyFormat.PartitionedPrefix":"object","Tags":"array","Tags[]":"object"}',
   ],
   [
     'AWS::Scheduler::Schedule',

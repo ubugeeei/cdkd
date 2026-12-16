@@ -370,6 +370,9 @@
       "StorageClassConfiguration",
       "UnreferencedFileRemoval"
     ],
+    "AWS::S3Vectors::VectorBucket": [
+      "LoggingConfiguration"
+    ],
     "AWS::WAFv2::WebACL": [
       "AnalyticsConfig",
       "ApplicationConfig",

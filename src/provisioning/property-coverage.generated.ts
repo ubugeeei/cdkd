@@ -3093,7 +3093,9 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
     'AWS::S3Vectors::VectorBucket',
     {
       handled: new Set<string>(['EncryptionConfiguration', 'Tags', 'VectorBucketName']),
-      silentDrop: new Map<string, string>(),
+      silentDrop: new Map<string, string>([
+        ['LoggingConfiguration', 'not yet implemented by cdkd'],
+      ]),
       createOnlyDrops: new Set<string>(),
       readOnly: new Set<string>(['CreationTime', 'VectorBucketArn']),
       ccRouteUnavailable: false,
