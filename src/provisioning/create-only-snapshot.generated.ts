@@ -73,7 +73,7 @@ export const CREATE_ONLY_PATHS_SNAPSHOT: ReadonlyMap<
   ['AWS::CodeBuild::Project', [['Name']]],
   ['AWS::CodeCommit::Repository', []],
   ['AWS::Cognito::UserPool', []],
-  ['AWS::DLM::LifecyclePolicy', []],
+  ['AWS::DLM::LifecyclePolicy', [['PolicyClass']]],
   [
     'AWS::DocDB::DBCluster',
     [
@@ -264,6 +264,7 @@ export const CREATE_ONLY_PATHS_SNAPSHOT: ReadonlyMap<
       ['Port'],
       ['Protocol'],
       ['ProtocolVersion'],
+      ['QuicCidEncryptionEnabled'],
       ['TargetType'],
       ['VpcId'],
     ],

@@ -71,6 +71,10 @@
       "IssuerConfiguration",
       "KeyConfiguration"
     ],
+    "AWS::DLM::LifecyclePolicy": [
+      "CrossRegionCopyConfiguration",
+      "PolicyClass"
+    ],
     "AWS::DocDB::DBCluster": [
       "AvailabilityZones",
       "CopyTagsToSnapshot",
@@ -178,6 +182,10 @@
     "AWS::ElastiCache::CacheCluster": [
       "SnapshotArns"
     ],
+    "AWS::ElasticLoadBalancingV2::TargetGroup": [
+      "QuicCidEncryption",
+      "QuicCidEncryptionEnabled"
+    ],
     "AWS::Glue::Connection": [
       "Tags"
     ],
@@ -242,7 +250,9 @@
       "EnableCloudwatchLogsExports",
       "EnableGlobalWriteForwarding",
       "EnableHttpEndpoint",
+      "EnableInternetAccessGateway",
       "EnableLocalWriteForwarding",
+      "EnableVPCNetworking",
       "EngineLifecycleSupport",
       "EngineMode",
       "GlobalClusterIdentifier",

@@ -348,11 +348,13 @@ export const NESTED_REQUIRED: ReadonlyMap<string, ReadonlyMap<string, readonly s
   [
     'AWS::DLM::LifecyclePolicy',
     new Map<string, readonly string[]>([
+      ['CrossRegionCopyConfiguration.CopyInterval', ['Interval', 'IntervalUnit']],
       ['Exclusions.ExcludeTags', ['Key', 'Value']],
       ['PolicyDetails.Actions', ['CrossRegionCopy', 'Name']],
       ['PolicyDetails.Actions.CrossRegionCopy', ['EncryptionConfiguration', 'Target']],
       ['PolicyDetails.Actions.CrossRegionCopy.EncryptionConfiguration', ['Encrypted']],
       ['PolicyDetails.Actions.CrossRegionCopy.RetainRule', ['Interval', 'IntervalUnit']],
+      ['PolicyDetails.CrossRegionCopyConfiguration.CopyInterval', ['Interval', 'IntervalUnit']],
       ['PolicyDetails.EventSource', ['Type']],
       ['PolicyDetails.EventSource.Parameters', ['EventType', 'SnapshotOwner']],
       ['PolicyDetails.Exclusions.ExcludeTags', ['Key', 'Value']],
@@ -623,6 +625,10 @@ export const NESTED_REQUIRED: ReadonlyMap<string, ReadonlyMap<string, readonly s
       ['DefaultActions.JwtValidationConfig', ['Issuer', 'JwksEndpoint']],
       ['DefaultActions.JwtValidationConfig.AdditionalClaims', ['Format', 'Name', 'Values']],
       ['DefaultActions.RedirectConfig', ['StatusCode']],
+      [
+        'MutualAuthentication.ClientCertificateIdentityFilters',
+        ['Action', 'Field', 'MatchType', 'Value'],
+      ],
       ['Tags', ['Key', 'Value']],
     ]),
   ],
