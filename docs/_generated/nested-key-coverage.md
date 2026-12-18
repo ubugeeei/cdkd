@@ -13,12 +13,12 @@ For every SDK provider that forwards a nested CFn config blob, diffs the blob's 
 ## Summary
 
 - Audited targets: **25**
-- Nested CFn key paths audited: **1449**
+- Nested CFn key paths audited: **1451**
 - Same spelling in SDK model: **1337**
 - Explicitly handled in provider: **80**
 - Allow-listed pass-throughs (does NOT block CI): **21**
 - **Case divergences (blocks CI): 0**
-- **No SDK member (blocks CI): 10**
+- **No SDK member (blocks CI): 12**
 - Write-evidence pass — fresh-object targets audited: **15**
 - **No write evidence (blocks CI): 1**
 - Shape pass — bare-array pairs clean: **174**
@@ -36,6 +36,8 @@ Each key below is templated by CFn but never reaches AWS: either it maps to no S
 | --- | --- | --- | --- |
 | `AWS::CloudFront::Distribution` | `DistributionConfig.Origins.CustomOriginConfig.OriginHttpVersion` | no-sdk-member | — |
 | `AWS::CloudFront::Distribution` | `DistributionConfig.Origins.VpcOriginConfig.OriginHttpVersion` | no-sdk-member | — |
+| `AWS::CloudWatch::AnomalyDetector` | `Configuration.AdaptationSpeed` | no-sdk-member | — |
+| `AWS::CloudWatch::AnomalyDetector` | `Configuration.OutlierFilteringStrength` | no-sdk-member | — |
 | `AWS::CodeBuild::Project` | `BuildBatchConfig.Restrictions.FleetsAllowed` | no-write-evidence | SDK has `fleetsAllowed`, but the provider never writes it |
 | `AWS::ECS::Service` | `ServiceConnectConfiguration.ContainerConfigurations` | no-sdk-member | — |
 | `AWS::ECS::Service` | `ServiceConnectConfiguration.ContainerConfigurations.LogLevel` | no-sdk-member | — |
@@ -236,7 +238,7 @@ CFn members whose SHAPE diverges from the same-spelled SDK member (bare array vs
 | `AWS::AppSync::GraphQLApi` | `appsync-provider.ts` | `@aws-sdk/client-appsync` | lower-first | yes | 33 | 1 |
 | `AWS::AppSync::Resolver` | `appsync-provider.ts` | `@aws-sdk/client-appsync` | lower-first | yes | 9 | 0 |
 | `AWS::CloudFront::Distribution` | `cloudfront-distribution-provider.ts` | `@aws-sdk/client-cloudfront` | exact | yes | 175 | 4 |
-| `AWS::CloudWatch::AnomalyDetector` | `cloudwatch-anomaly-detector-provider.ts` | `@aws-sdk/client-cloudwatch` | exact | yes | 31 | 1 |
+| `AWS::CloudWatch::AnomalyDetector` | `cloudwatch-anomaly-detector-provider.ts` | `@aws-sdk/client-cloudwatch` | exact | yes | 33 | 1 |
 | `AWS::CodeBuild::Project` | `codebuild-provider.ts` | `@aws-sdk/client-codebuild` | lower-first | yes | 99 | 4 |
 | `AWS::ECS::Service` | `ecs-provider.ts` | `@aws-sdk/client-ecs` | lower-first | yes | 124 | 10 |
 | `AWS::ECS::TaskDefinition` | `ecs-provider.ts` | `@aws-sdk/client-ecs` | lower-first | yes | 146 | 6 |

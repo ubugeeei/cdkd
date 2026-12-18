@@ -1425,6 +1425,7 @@ export const NESTED_REQUIRED: ReadonlyMap<string, ReadonlyMap<string, readonly s
       ['ReplicationConfiguration', ['Role', 'Rules']],
       ['ReplicationConfiguration.Rules', ['Destinations']],
       ['ReplicationConfiguration.Rules.Destinations', ['DestinationTableBucketARN']],
+      ['ReplicationConfiguration.Rules.Destinations.Metrics', ['Status']],
       ['Tags', ['Key', 'Value']],
     ]),
   ],

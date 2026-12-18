@@ -1,12 +1,12 @@
 {
   "summary": {
     "targetCount": 25,
-    "nestedKeyCount": 1449,
+    "nestedKeyCount": 1451,
     "sameSpelling": 1337,
     "providerHandled": 80,
     "allowListed": 21,
     "caseDivergence": 0,
-    "noSdkMember": 10,
+    "noSdkMember": 12,
     "noWriteEvidence": 1,
     "freshObjectTargets": 15,
     "shapeClean": 174,
@@ -2230,8 +2230,15 @@
       "sdkClientPackage": "@aws-sdk/client-cloudwatch",
       "keyStyle": "exact",
       "freshObjectMapper": true,
-      "nestedKeyCount": 31,
+      "nestedKeyCount": 33,
       "entries": [
+        {
+          "resourceType": "AWS::CloudWatch::AnomalyDetector",
+          "nestedKey": "Configuration.AdaptationSpeed",
+          "topLevelProperty": "Configuration",
+          "terminalKey": "AdaptationSpeed",
+          "bucket": "no-sdk-member"
+        },
         {
           "resourceType": "AWS::CloudWatch::AnomalyDetector",
           "nestedKey": "Configuration.ExcludedTimeRanges",
@@ -2259,6 +2266,13 @@
           "topLevelProperty": "Configuration",
           "terminalKey": "MetricTimeZone",
           "bucket": "provider-handled"
+        },
+        {
+          "resourceType": "AWS::CloudWatch::AnomalyDetector",
+          "nestedKey": "Configuration.OutlierFilteringStrength",
+          "topLevelProperty": "Configuration",
+          "terminalKey": "OutlierFilteringStrength",
+          "bucket": "no-sdk-member"
         },
         {
           "resourceType": "AWS::CloudWatch::AnomalyDetector",
@@ -2453,7 +2467,7 @@
       "shapeEntries": [],
       "shapeCleanCount": 3,
       "unmatchedDefinitions": [
-        "Configuration"
+        "MetricConfiguration"
       ],
       "usedSegmentRenames": [],
       "usedTerminalRenames": []
