@@ -1323,7 +1323,7 @@ export const PROPERTY_COVERAGE_BY_TYPE: ReadonlyMap<string, PropertyCoverage> = 
         'Tags',
         'VpcId',
       ]),
-      silentDrop: new Map<string, string>(),
+      silentDrop: new Map<string, string>([['MaxRules', 'not yet implemented by cdkd']]),
       createOnlyDrops: new Set<string>(),
       readOnly: new Set<string>(['GroupId', 'Id']),
       ccRouteUnavailable: false,

@@ -142,6 +142,9 @@
     "AWS::EC2::Route": [
       "OdbNetworkArn"
     ],
+    "AWS::EC2::SecurityGroup": [
+      "MaxRules"
+    ],
     "AWS::EC2::Subnet": [
       "AssignIpv6AddressOnCreation",
       "AvailabilityZoneId",
